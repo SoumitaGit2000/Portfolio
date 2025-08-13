@@ -1,0 +1,112 @@
+
+.intro{
+    height: calc(100vh - 4rem);
+    width: 100vw;
+    max-width: 75rem;
+    margin: 0 auto;
+    justify-content: space-between;
+    overflow: hidden;
+    position: relative;
+}
+.bg{
+    height: 75vh;
+    position: absolute;
+    top:3rem;
+    right:0;
+    z-index:-1;
+    object-fit: cover;
+}
+.container-1
+{
+    height: 100vh;
+    width: 90vw;
+    margin-right: 10rem;
+    font-size: 3rem;
+    font-weight: 700;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    overflow: hidden;
+}
+.container-2 {
+    flex: 1 1 40%;
+    min-width: 250px;
+    display: flex;
+    justify-content: center;
+}
+.hello{
+    font-size: 1.9rem;
+    font-weight: 300;
+}
+.ptext{
+    font-size: medium;
+    font-weight: 300;
+    word-wrap: wrap;
+    overflow: hidden;
+     margin-top: 1rem;
+}
+.name1{
+    color: yellow;
+}
+.button{
+    background-color: aliceblue;
+    color: black;
+    margin: 1rem 0;
+    padding: 0.75rem 1.5rem;
+    border: none;
+    border-radius: 2rem;
+    height: 4rem;
+    width: 15rem;
+
+    display: flex;              
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;                 
+    cursor: pointer;
+    text-align: center;
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+.button:hover{
+    background-color: rgb(200, 200, 200);
+}
+
+.button:active {
+    transform: translateY(4px);  /* Push down */
+    box-shadow: 0 1px 0 #aaa;    /* Reduce shadow */
+}
+
+.hm{
+    height: 1.8rem;
+    width: 2rem;
+    object-fit: cover;
+}
+.hm1 {
+    margin: 0;
+    padding: 0;
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+@media screen and (max-width:840px) {
+    .bg{
+        right:-10vw;
+    }
+    .ptext{
+        font-size: 10vw;
+    }
+    .hello{
+        font-size:4.5vw;
+    }
+}
+@media screen and (max-width:520px) {
+    .bg{
+        right:-30vw;
+    }
+}
+@media screen and (max-width:500px) {
+    .bg{
+        right:-30vw;
+    }
+}

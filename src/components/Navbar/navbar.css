@@ -1,0 +1,109 @@
+.navbar{
+    height: 4rem;
+    width: 100%;
+    padding: 1rem 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+    z-index: 3;
+    background-color: #fefdfd;;
+}
+.navbar .logo {
+   height: 3rem;
+}
+
+.navbar .nav-link {
+    display: flex;
+    gap: 1.5rem;
+    color: rgb(16, 10, 10);
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.navbar .contact {
+    display: flex;
+    gap: 1.5rem;
+    color: rgb(19, 14, 14);
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.desktopMenu:hover
+{
+    color: rgb(45, 45, 1);
+    padding-bottom: 0.5rem;
+    border-bottom: 3px solid rgb(45, 45, 1);
+}
+
+.navbar .contact{
+    background-color: black;
+    color: #fefdfd;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.5rem 2rem;
+    border-radius: 2rem;
+    box-shadow: 0 5px 0 #a9a8a8;
+    cursor: pointer;
+}
+
+.contact:hover {
+    background: black;
+}
+
+/* Pressed effect */
+.contact:active {
+    transform: translateY(4px);  /* Push down */
+    box-shadow: 0 1px 0 #aaa;    /* Reduce shadow */
+}
+
+.mobmenu{
+    height: 4rem;
+    width: 4rem;
+    cursor: pointer;
+    display: none;
+}
+
+
+/* ---------- Mobile menu style ---------- */
+@media screen and (max-width: 768px) {
+    .nav-link {
+        position: absolute;
+        top: 4rem;
+        right: 2rem;
+        z-index: 2;
+        flex-direction: column;
+        padding: 0.5rem;
+        height: fit-content;
+        min-width: 15rem;
+        background-color: #fefdfd;
+        border-radius: 1rem;
+        color: rgb(40, 40, 40);
+        display: none; /* hidden by default, toggled via JS */
+    }
+
+    .mobmenu {
+        display: block; /* show burger icon on mobile */
+    }
+
+    /* Hide contact button inside navbar on mobile */
+    .navbar .contact {
+        display: none;
+    }
+}
+/* ---------- Desktop menu style ---------- */
+@media screen and (min-width: 769px) {
+    .nav-link {
+        position: static;
+        flex-direction: row;
+        background: none;
+        color: rgb(16, 10, 10);
+        padding: 0;
+        min-width: auto;
+        border-radius: 0;
+        height: auto;
+    }
+}
