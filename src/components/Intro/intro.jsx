@@ -11,7 +11,7 @@ const Intro = () => {
         const pdfUrl = pdfUrl1; 
         const link = document.createElement("a");
         link.href = pdfUrl;
-        link.download = "Soumita_Banerjee_CV.pdf";
+        link.download = "CV_Soumita_Banerjee.pdf";
         document.body.appendChild(link);
         link.click();
         document.body.removeChild(link);
